@@ -1,6 +1,6 @@
 amqp==5.3.1
 anndata==0.10.8
-anyio==4.8.0
+anyio==4.14.2
 anytree==2.12.1
 array_api_compat==1.9.1
 billiard==4.2.1
