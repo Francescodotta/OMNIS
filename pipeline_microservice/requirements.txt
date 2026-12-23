@@ -79,7 +79,7 @@ pyopenms==3.2.0
 pyparsing==3.2.0
 pyteomics==4.7.5
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pytz==2024.2
 PyYAML==6.0.2
 readfcs==1.1.9
